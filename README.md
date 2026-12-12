@@ -25,7 +25,7 @@ La versión elegida y su verificación están en la [ficha de versión](plan/fic
 ## Páginas del proyecto
 
 - [Sprint 0 · Arranque, paso a paso](plan/plan-de-trabajo.md)
-- *Sprint 1 · Montaje (Próximamente)*
+- [Sprint 1 · Montaje](sprint-1.md)
 - *Sprint 2 · Servicios (Próximamente)*
 - *Sprint 3 · Cierre (Próximamente)*
 - *Qué es cada cosa (Próximamente)*: repositorio, plan de trabajo, ficha de versión, commit y las demás palabras del proyecto.
