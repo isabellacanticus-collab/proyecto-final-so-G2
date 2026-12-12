@@ -20,11 +20,108 @@ Instalamos Linux Mint 22.3 en VirtualBox (`g02-grafica`) con particionado manual
 ### Particiones (justificación)
 - `/` (17 GB): sistema operativo, programas y actualizaciones.
 - `swap` (2 GB): memoria de intercambio de respaldo para la VM (4 GB RAM).
-- `/home` (6 GB aprox.): archivos de usuario separados del sistema.
+- `/home` (7 GB aprox.): archivos de usuario separados del sistema.
+
+
 
 ### Comandos
-```bash
+```
+bash
 date
 lsblk
 df -h
 cat /etc/fstab
+```
+
+## Punto 2 — VM consola (Rocky Linux)
+**Responsable:** Isabella Canticus Zambrano
+
+### Qué hicimos
+Instalamos Rocky Linux 9.9 en g02-consola con particionado manual y se instalaron las herramientas solicitadas.
+### Particiones (justificación)
+- / (10 GB): sistema y paquetes base.
+- /var (10 GB): datos variables; Docker/Minikube usan /var/lib/docker.
+- swap (1 GB): intercambio para 2 GB de RAM.
+- /home (3 GB): archivos de usuario separados del sistema.
+- /boot (1 GB): espacio restante
+
+### Comandos
+```
+date
+lsblk
+df -h
+cat /etc/fstab
+sudo dnf install -y make rsync curl git wget
+make --version
+rsync --version | head -n 1
+curl --version | head -n 1
+git --version
+wget --version | head -n 1
+```
+
+### Evidencias
+(Insertar capturas)
+
+### Explicación breve
+Se usó instalación personalizada (Custom) en Anaconda y se comprobó la instalación de herramientas.
+
+
+## Punto 3 — Red
+**Responsable:** Javier Alejandro Baquero Salcedo
+
+### Qué hicimos
+Configuramos 2 adaptadores (NAT y solo-anfitrión) y verificamos conectividad entre VMs.
+
+### Comandos
+```
+date
+ip a
+ping -c 4 192.168.56.11   # Mint -> Rocky
+ping -c 4 192.168.56.10   # Rocky -> Mint
+```
+
+### Evidencias
+<img width="1018" height="447" alt="Ip a Mint" src="https://github.com/user-attachments/assets/fcea837e-1563-4acf-8de6-9269982ad9ad" />
+<img width="1020" height="358" alt="Ip a Rocky" src="https://github.com/user-attachments/assets/40dc98c2-3435-45d6-afe4-3d7f8cd5c390" />
+<img width="1277" height="370" alt="Verificación ping Mint a Rocky" src="https://github.com/user-attachments/assets/bb65cb9a-b3c4-4858-9fef-90765d620424" />
+<img width="1272" height="225" alt="Verificación ping Rocky a Mint" src="https://github.com/user-attachments/assets/ed61f02b-2ce0-4803-8e4e-2ddb031836b2" />
+
+### Explicaciòn
+NAT nos da internet y la red host-only o solo-anfitrion permite comunicar las VMs. IPs 192.168.56.10 (Mint) y 192.168.56.11 (Rocky).
+
+
+## Punto 4 — SSH
+**Responsable:** Javier Alejandro Baquero Salcedo
+
+### Qué hicimos
+Conectamos por SSH desde g02-grafica hacia g02-consola.
+
+### Comandos
+# Rocky
+```
+sudo systemctl enable --now sshd
+```
+# Mint
+```
+ssh javier@192.168.56.11
+hostname
+```
+
+## Evidencias
+<img width="1022" height="312" alt="Conexion ssh Mint a Rocky" src="https://github.com/user-attachments/assets/f878f315-98dd-4bfe-af2a-856b5dfbad7b" />
+
+### Explicación
+Se inició sesión remota desde Mint a Rocky usando la IP host-only y comprobamos acceso con hostname.
+
+
+## Punto 5 — Instantáneas
+**Responsable:** Laura Sofia Gil Torres / Isabella Canticus Zambrano
+
+### Qué hicimos
+Se creó una instantánea por VM con nombre instalacion-limpia, con la VM apagada y la instalación terminada.
+
+### Evidencias
+(captura pestaña instantáneas de g02-grafica y g02-consola)
+
+### Explicación 
+Las instantáneas permiten volver al estado limpio de instalación.
