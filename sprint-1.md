@@ -21,17 +21,18 @@ Instalamos Linux Mint 22.3 en VirtualBox (`g02-grafica`) con particionado manual
 - `/` (17 GB): sistema operativo, programas y actualizaciones.
 - `swap` (2 GB): memoria de intercambio de respaldo para la VM (4 GB RAM).
 - `/home` (7 GB aprox.): archivos de usuario separados del sistema.
-
-
+  
+<img width="2557" height="1380" alt="Editor particiones grafica" src="https://github.com/user-attachments/assets/644df606-e300-47dd-b5f0-7d86b3a51f41" />
 
 ### Comandos
 ```
-bash
 date
 lsblk
 df -h
 cat /etc/fstab
 ```
+
+<img width="1025" height="765" alt="lsblk , df -h , cat _etc_fstab grafica" src="https://github.com/user-attachments/assets/c68fdc09-ecb9-4b40-b5ed-bc9f15a7d101" />
 
 ## Punto 2 — VM consola (Rocky Linux)
 **Responsable:** Isabella Canticus Zambrano
@@ -121,7 +122,12 @@ Se inició sesión remota desde Mint a Rocky usando la IP host-only y comprobamo
 Se creó una instantánea por VM con nombre instalacion-limpia, con la VM apagada y la instalación terminada.
 
 ### Evidencias
-(captura pestaña instantáneas de g02-grafica y g02-consola)
+
+<img width="2557" height="1381" alt="Instalacion limpia consola" src="https://github.com/user-attachments/assets/bbbcbc51-a07c-461f-bca0-e7b2b8f28b55" />
+<img width="2556" height="1372" alt="Instalacion limpia grafica" src="https://github.com/user-attachments/assets/74f3152a-4471-4fbe-8a36-fcf98b2ae8d1" />
+
+
+
 
 ### Explicación 
 Las instantáneas permiten volver al estado limpio de instalación.
