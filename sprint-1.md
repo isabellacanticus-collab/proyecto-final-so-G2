@@ -7,7 +7,7 @@ Montar dos máquinas virtuales Linux en VirtualBox, configurar red y SSH, y deja
 - VM consola: `g02-consola` (Rocky Linux 9.9), usuario `javier`.
 
 ## Código del sprint
-Código publicado por el docente: `YD02-CKD4` (guardado en `~/codigo_sprint1.txt` en ambas VMs).
+Código: `YD02-CKD4` 
 
 ---
 
