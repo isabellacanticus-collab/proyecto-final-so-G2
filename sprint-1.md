@@ -54,8 +54,6 @@ Instalamos Rocky Linux 9.9 en g02-consola con particionado manual y se instalaro
 <img width="2557" height="1377" alt="Editor particiones consola" src="https://github.com/user-attachments/assets/feb23d04-3add-4cae-bc1f-996ff6af65c2" />
 
 ### Comandos
-<img width="1282" height="673" alt="lsblk, df -h, cat _etc_stab consola" src="https://github.com/user-attachments/assets/b1b6077b-5932-40c1-94cb-386112e65af8" />
-
 ```
 date
 lsblk
@@ -68,7 +66,7 @@ curl --version | head -n 1
 git --version
 wget --version | head -n 1
 ```
-
+<img width="1282" height="673" alt="lsblk, df -h, cat _etc_stab consola" src="https://github.com/user-attachments/assets/b1b6077b-5932-40c1-94cb-386112e65af8" />
 ### Evidencias
 <img width="747" height="65" alt="Codigo sprint 1 Rocky" src="https://github.com/user-attachments/assets/e59ca7aa-80b9-4446-8a6d-ba2fbfc349af" />
 <img width="1282" height="805" alt="5 herracmientas consola" src="https://github.com/user-attachments/assets/3ce8f041-7669-44e7-b796-5ff24ae4bf7b" />
