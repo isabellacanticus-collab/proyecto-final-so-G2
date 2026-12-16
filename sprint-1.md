@@ -14,6 +14,9 @@ Código: `YD02-CKD4`
 ## Punto 1 — VM gráfica (Linux Mint)
 **Responsable:** Laura Sofia Gil Torres
 
+<img width="1267" height="147" alt="Codigo sprint 1 Mint" src="https://github.com/user-attachments/assets/20e91bf8-bf2c-48b2-8676-496f74cb17dc" />
+
+
 ### Qué hicimos
 Instalamos Linux Mint 22.3 en VirtualBox (`g02-grafica`) con particionado manual, configuramos 2 navegadores y 2 editores.
 
@@ -38,6 +41,10 @@ cat /etc/fstab
 
 <img width="651" height="440" alt="Navegadores y editores funcionales (1)" src="https://github.com/user-attachments/assets/0c6b2ff1-a4cc-4a6f-be0c-9e248d02a1f0" />
 
+Aqui se evidencia la descarga y verificación de los navegadores y editores.
+
+**Navegadores:** Google Chrome y Firefox
+**Editores:** Xed y Nano
 
 ## Punto 2 — VM consola (Rocky Linux)
 **Responsable:** Isabella Canticus Zambrano
