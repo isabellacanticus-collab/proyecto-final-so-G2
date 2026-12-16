@@ -55,6 +55,7 @@ Instalamos Rocky Linux 9.9 en g02-consola con particionado manual y se instalaro
 
 ### Comandos
 <img width="1282" height="673" alt="lsblk, df -h, cat _etc_stab consola" src="https://github.com/user-attachments/assets/b1b6077b-5932-40c1-94cb-386112e65af8" />
+
 ```
 date
 lsblk
