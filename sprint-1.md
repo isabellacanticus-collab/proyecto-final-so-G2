@@ -34,11 +34,17 @@ cat /etc/fstab
 
 <img width="1025" height="765" alt="lsblk , df -h , cat _etc_fstab grafica" src="https://github.com/user-attachments/assets/c68fdc09-ecb9-4b40-b5ed-bc9f15a7d101" />
 
+### Evidencia de los navegadores y editores
+
+<img width="651" height="440" alt="Navegadores y editores funcionales (1)" src="https://github.com/user-attachments/assets/0c6b2ff1-a4cc-4a6f-be0c-9e248d02a1f0" />
+
+
 ## Punto 2 — VM consola (Rocky Linux)
 **Responsable:** Isabella Canticus Zambrano
 
 ### Qué hicimos
 Instalamos Rocky Linux 9.9 en g02-consola con particionado manual y se instalaron las herramientas solicitadas.
+
 ### Particiones (justificación)
 - / (10 GB): sistema y paquetes base.
 - /var (10 GB): datos variables; Docker/Minikube usan /var/lib/docker.
@@ -126,7 +132,10 @@ Se creó una instantánea por VM con nombre instalacion-limpia, con la VM apagad
 
 ### Evidencias
 
+# g02-consola
 <img width="2557" height="1381" alt="Instalacion limpia consola" src="https://github.com/user-attachments/assets/bbbcbc51-a07c-461f-bca0-e7b2b8f28b55" />
+
+# g02-grafica
 <img width="2556" height="1372" alt="Instalacion limpia grafica" src="https://github.com/user-attachments/assets/74f3152a-4471-4fbe-8a36-fcf98b2ae8d1" />
 
 
