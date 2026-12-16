@@ -32,7 +32,16 @@ La versión elegida y su verificación están en la [ficha de versión](plan/fic
 
 ## Cuadro comparativo del instalador
 
-*(Aquí irá el cuadro de mínimo 6 filas: instalador, herramienta de particionado, comando para instalar y actualizar paquetes, firewall, grupo de administradores y comando para iniciar y detener servicios. Se llenará en el Sprint 1).*
+Comparación de las dos distribuciones usadas en las máquinas virtuales.
+
+| Aspecto | Linux Mint 22.3 (`g02-grafica`) | Rocky Linux 9.9 (`g02-consola`) |
+|---|---|---|
+| Instalador | Ubiquity (instalador de Linux Mint) | Anaconda |
+| Herramienta de particionado | Opción **Something else** ( para particionado manual en el instalador de Mint/Ubiquity) | Opción **Custom** en *Installation Destination* ( para particionado manual en Anaconda) |
+| Comando para instalar y actualizar paquetes | Instalar: `sudo apt install <paquete>` <br> Actualizar: `sudo apt update && sudo apt upgrade` | Instalar: `sudo dnf install <paquete>` <br> Actualizar: `sudo dnf update` |
+| Firewall | `ufw` | firewalld (`firewall-cmd`) |
+| Grupo de administradores | `sudo` | `wheel` |
+| Comando para iniciar y detener servicios | Iniciar: `sudo systemctl start <servicio>` <br> Detener: `sudo systemctl stop <servicio>` | Iniciar: `sudo systemctl start <servicio>` <br> Detener: `sudo systemctl stop <servicio>` |
 
 ## Conclusiones
 
@@ -40,7 +49,11 @@ La versión elegida y su verificación están en la [ficha de versión](plan/fic
 
 ## Uso de inteligencia artificial
 
-*(Aquí declararán qué herramientas de IA usaron y para qué. Las evidencias y las explicaciones las producen ustedes).*
+*Google Gemini* para organizaciòn visual del github y algunas correcciones de opciones
+
+*OpenCode* para revisiòn de cumplimientos de la rubrica
+
+*(Aquí se declaran qué herramientas de IA se usaron y para qué. Las evidencias y las explicaciones las producimos nosotros mismos).*
 
 ## Repositorio
 
