@@ -46,11 +46,11 @@ cat /etc/fstab
 Instalamos Rocky Linux 9.9 en g02-consola con particionado manual y se instalaron las herramientas solicitadas.
 
 ### Particiones (justificación)
-- / (10 GB): sistema y paquetes base.
-- /var (10 GB): datos variables; Docker/Minikube usan /var/lib/docker.
-- swap (1 GB): intercambio para 2 GB de RAM.
-- /home (3 GB): archivos de usuario separados del sistema.
-- /boot (1 GB): espacio restante
+- `/` (10 GB): sistema y paquetes base.
+- `/var` (10 GB): datos variables; Docker/Minikube usan `/var/lib/docker`.
+- `swap` (1 GB): intercambio para 2 GB de RAM.
+- `/home` (3 GB): archivos de usuario separados del sistema.
+- `/boot` (1 GB): archivos de arranque del sistema y kernel.
 <img width="2557" height="1377" alt="Editor particiones consola" src="https://github.com/user-attachments/assets/feb23d04-3add-4cae-bc1f-996ff6af65c2" />
 
 ### Comandos
