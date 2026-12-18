@@ -151,3 +151,8 @@ Se creó una instantánea por VM con nombre instalacion-limpia, con la VM apagad
 
 ### Explicación 
 Las instantáneas permiten volver al estado limpio de instalación.
+
+## Video Sprint 1
+- Enlace: (https://youtu.be/GIATADRSwCc)
+- Duración: 2:47 minutos. 📹
+- Participaciòn: Javier Alejandro Baquero Salcedo, Laura Sofia Gil Torres, Isabella Canticus Zambrano.
