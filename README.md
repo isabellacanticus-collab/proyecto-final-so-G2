@@ -28,6 +28,7 @@ La versión elegida y su verificación están en la [ficha de versión](plan/fic
 - [Sprint 1 · Montaje](sprint-1.md)
 - [Sprint 2 · Servicios](sprint-2.md)
 - [Sprint 3 · Cierre](sprint-3.md)
+- [Sitio Web · Enlace](SitioWeb/index.html)
 - *Qué es cada cosa (Próximamente)*: repositorio, plan de trabajo, ficha de versión, commit y las demás palabras del proyecto.
 
 ## Cuadro comparativo del instalador
