@@ -28,7 +28,7 @@ La versión elegida y su verificación están en la [ficha de versión](plan/fic
 - [Sprint 1 · Montaje](sprint-1.md)
 - [Sprint 2 · Servicios](sprint-2.md)
 - [Sprint 3 · Cierre](sprint-3.md)
-- [Sitio Web · Enlace](docs/index.html](https://isabellacanticus-collab.github.io/proyecto-final-so-G2/))
+- [Sitio Web · Enlace](https://isabellacanticus-collab.github.io/proyecto-final-so-G2/)
 - *Qué es cada cosa (Próximamente)*: repositorio, plan de trabajo, ficha de versión, commit y las demás palabras del proyecto.
 
 ## Cuadro comparativo del instalador
