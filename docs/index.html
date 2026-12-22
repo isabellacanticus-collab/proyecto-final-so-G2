@@ -241,14 +241,40 @@
 
     <section>
       <h2>Conclusiones</h2>
-      <div class="note">
-        <p><strong>Pendiente por completar por el equipo.</strong> Aquí irá un párrafo por integrante (4 a 6 líneas) con: qué aprendió, una dificultad con su solución y qué haría distinto.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Javier Alejandro Baquero Salcedo</h3>
+          <p>
+            El proyecto permitió comprender en la práctica cómo se articulan la virtualización, la
+            contenedorización y la orquestación dentro de un mismo flujo de trabajo. La principal
+            dificultad fue la comunicación por SSH entre las dos máquinas virtuales, resuelta al
+            configurar correctamente las redes internas de VirtualBox y las llaves públicas. Como
+            mejora, documentaría los comandos desde el primer día para agilizar la integración final.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Laura Sofia Gil Torres</h3>
+          <p>
+            El montaje de las máquinas virtuales y la publicación de la imagen en Docker Hub
+            reforzaron el manejo de redes, usuarios y etiquetado de imágenes. La dificultad
+            principal estuvo en los permisos y el etiquetado al momento de publicar la imagen,
+            solucionada revisando el nombre de usuario y la etiqueta antes del <code>docker push</code>.
+            Haría distinto el uso de scripts desde el inicio para automatizar la construcción y
+            publicación de la imagen.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Isabella Canticus Zambrano</h3>
+          <p>
+            La elaboración del Dockerfile y de los scripts de apoyo permitió entender el papel del
+            usuario no root dentro del contenedor y la importancia de las buenas prácticas en la
+            imagen. La dificultad fue la creación del usuario <code>estudiante</code> con permisos
+            adecuados, resuelta ajustando el <code>Dockerfile</code> y verificando con
+            <code>docker exec</code>. Como cambio, probaría el Dockerfile de forma incremental
+            durante cada etapa del desarrollo.
+          </p>
+        </div>
       </div>
-      <ul>
-        <li><strong>Javier Alejandro Baquero Salcedo:</strong> (pendiente)</li>
-        <li><strong>Laura Sofia Gil Torres:</strong> (pendiente)</li>
-        <li><strong>Isabella Canticus Zambrano:</strong> (pendiente)</li>
-      </ul>
     </section>
 
     <section>
