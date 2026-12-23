@@ -29,7 +29,6 @@ La versión elegida y su verificación están en la [ficha de versión](plan/fic
 - [Sprint 2 · Servicios](sprint-2.md)
 - [Sprint 3 · Cierre](sprint-3.md)
 - [Sitio Web · Enlace](https://isabellacanticus-collab.github.io/proyecto-final-so-G2/)
-- *Qué es cada cosa (Próximamente)*: repositorio, plan de trabajo, ficha de versión, commit y las demás palabras del proyecto.
 
 ## Cuadro comparativo del instalador
 
@@ -46,15 +45,13 @@ Comparación de las dos distribuciones usadas en las máquinas virtuales.
 
 ## Conclusiones
 
-*(Aquí irá un párrafo por integrante, con su nombre, de 4 a 6 líneas: qué aprendió, una dificultad con su solución y qué haría distinto. Se llenará al final del proyecto).*
+*Laura Sofia Gil Torres:* Aprendí demasiado sobre el uso de Linux en este proyecto hasta el punto de que iba entendiendo más y más la función de cada cosa y ejecutarla sin tener que mirar el comando, una dificultad que tuve fue a la hora trabajar con los contenedores del sprint 3 que la conexión provocaban una falla en la consola, lo que se hizo fue probar con un comando más corto y forzar el tiempo límite de espera antes del timeout y de ahi pudimos seguir, algo que haría diferente es que si me organizaria más a la hora de ejecución pero de resto agradezco mucho todas las enseñanzas que nos dejó esto.
 
 ## Uso de inteligencia artificial
 
 *Google Gemini* para organizaciòn visual del github y algunas correcciones de opciones
 
 *OpenCode* para revisiòn de cumplimientos de la rubrica
-
-*(Aquí se declaran qué herramientas de IA se usaron y para qué. Las evidencias y las explicaciones las producimos nosotros mismos).*
 
 ## Repositorio
 
